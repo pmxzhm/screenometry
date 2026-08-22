@@ -1,0 +1,306 @@
+[
+  {
+    "name": "Gujarat Science City",
+    "ratio": "1.43:1",
+    "width": 96,
+    "height": 67,
+    "city": "Ahmedabad",
+    "state": "Gujarat"
+  },
+  {
+    "name": "PVR: Palladium Mall, Ahmedabad",
+    "ratio": "1.90:1",
+    "width": 53,
+    "height": 30,
+    "city": "Ahmedabad",
+    "state": "Gujarat"
+  },
+  {
+    "name": "Rajhans Cinemas: Rajhans Precia, Surat",
+    "ratio": "1.90:1",
+    "width": 59,
+    "height": 30,
+    "city": "Surat",
+    "state": "Gujarat"
+  },
+  {
+    "name": "PVR: Select City Walk",
+    "ratio": "1.90:1",
+    "width": 53,
+    "height": 30,
+    "city": "Delhi",
+    "state": "Delhi"
+  },
+  {
+    "name": "PVR IMAX with Laser, Priya",
+    "ratio": "1.90:1",
+    "width": 69,
+    "height": 36,
+    "city": "Delhi",
+    "state": "Delhi"
+  },
+  {
+    "name": "PVR: Vegas Dwarka",
+    "ratio": "1.90:1",
+    "width": 68,
+    "height": 38,
+    "city": "Delhi",
+    "state": "Delhi"
+  },
+  {
+    "name": "INOX: Vishal Mall, Rajouri Garden",
+    "ratio": "1.90:1",
+    "width": 50,
+    "height": 26,
+    "city": "Delhi",
+    "state": "Delhi"
+  },
+  {
+    "name": "INOX: COCA-COLA IMAX Paras, Nehru Place",
+    "ratio": "1.90:1",
+    "width": 52,
+    "height": 28,
+    "city": "Delhi",
+    "state": "Delhi"
+  },
+  {
+    "name": "Gurugram Pepsi PVR Ambience",
+    "ratio": "1.90:1",
+    "width": 53,
+    "height": 30,
+    "city": "Gurugram",
+    "state": "Haryana"
+  },
+  {
+    "name": "PVR: Superplex Logix",
+    "ratio": "1.90:1",
+    "width": 71,
+    "height": 40,
+    "city": "Noida",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "name": "PVR: Superplex Mall Of India",
+    "ratio": "1.90:1",
+    "width": 49,
+    "height": 26,
+    "city": "Noida",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "name": "INOX: Megaplex Phoenix Palassio Mall",
+    "ratio": "1.90:1",
+    "width": 60,
+    "height": 33,
+    "city": "Lucknow",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "name": "PVR ICON: Phoenix Palladium, Lower Parel Mumbai",
+    "ratio": "1.90:1",
+    "width": 63,
+    "height": 33,
+    "city": "Mumbai",
+    "state": "Maharashtra"
+  },
+  {
+    "name": "INOX: Megaplex, Inorbit Mall, Malad",
+    "ratio": "1.90:1",
+    "width": 57,
+    "height": 32,
+    "city": "Mumbai",
+    "state": "Maharashtra"
+  },
+  {
+    "name": "INOX Megaplex: Sky City Mall, Borivali",
+    "ratio": "1.90:1",
+    "width": 69,
+    "height": 36,
+    "city": "Mumbai",
+    "state": "Maharashtra"
+  },
+  {
+    "name": "INOX: R-City, Ghatkopar",
+    "ratio": "1.90:1",
+    "width": 55,
+    "height": 30,
+    "city": "Mumbai",
+    "state": "Maharashtra"
+  },
+  {
+    "name": "Maison INOX: Jio World Plaza, BKC",
+    "ratio": "1.90:1",
+    "width": 55,
+    "height": 29,
+    "city": "Mumbai",
+    "state": "Maharashtra"
+  },
+  {
+    "name": "EROS INOX IMAX Cinema: Churchgate",
+    "ratio": "1.90:1",
+    "width": 56,
+    "height": 28,
+    "city": "Mumbai",
+    "state": "Maharashtra"
+  },
+  {
+    "name": "Miraj Cinemas: IMAX, Wadala",
+    "ratio": "1.90:1",
+    "width": 72,
+    "height": 41,
+    "city": "Mumbai",
+    "state": "Maharashtra"
+  },
+  {
+    "name": "Cinepolis: Nexus Seawoods, Nerul, Navi Mumbai",
+    "ratio": "1.90:1",
+    "width": 57,
+    "height": 31,
+    "city": "Navi Mumbai",
+    "state": "Maharashtra"
+  },
+  {
+    "name": "Cinepolis: Lake Shore, Thane (EX Viviana Mall)",
+    "ratio": "1.90:1",
+    "width": 57,
+    "height": 32,
+    "city": "Thane",
+    "state": "Maharashtra"
+  },
+  {
+    "name": "INOX Megaplex Phoenix Mall of the Millennium Wakad",
+    "ratio": "1.90:1",
+    "width": 60,
+    "height": 33,
+    "city": "Pune",
+    "state": "Maharashtra"
+  },
+  {
+    "name": "Cinepolis: Nexus WESTEND Mall Aundh, Pune",
+    "ratio": "1.90:1",
+    "width": 55,
+    "height": 31,
+    "city": "Pune",
+    "state": "Maharashtra"
+  },
+  {
+    "name": "PVR: Nexus (Formerly Forum), Koramangala",
+    "ratio": "1.90:1",
+    "width": 61,
+    "height": 32,
+    "city": "Bengaluru",
+    "state": "Karnataka"
+  },
+  {
+    "name": "PVR: Vega City, Bannerghatta Road",
+    "ratio": "1.90:1",
+    "width": 62,
+    "height": 33,
+    "city": "Bengaluru",
+    "state": "Karnataka"
+  },
+  {
+    "name": "PVR: VR Bengaluru, Whitefield Road",
+    "ratio": "1.90:1",
+    "width": 62,
+    "height": 34,
+    "city": "Bengaluru",
+    "state": "Karnataka"
+  },
+  {
+    "name": "INOX: Galleria Mall. Yelahanka",
+    "ratio": "1.90:1",
+    "width": 55,
+    "height": 31,
+    "city": "Bengaluru",
+    "state": "Karnataka"
+  },
+  {
+    "name": "INOX: Mantri Square, Malleshwaram",
+    "ratio": "1.90:1",
+    "width": 53,
+    "height": 29,
+    "city": "Bengaluru",
+    "state": "Karnataka"
+  },
+  {
+    "name": "Cinepolis: Nexus Shantiniketan, Bengaluru",
+    "ratio": "1.90:1",
+    "width": 56,
+    "height": 30,
+    "city": "Bengaluru",
+    "state": "Karnataka"
+  },
+  {
+    "name": "Cinepolis: Centre Square, Kochi",
+    "ratio": "1.90:1",
+    "width": 52,
+    "height": 27,
+    "city": "Kochi",
+    "state": "Kerala"
+  },
+  {
+    "name": "PVR: Lulu, Trivandrum",
+    "ratio": "1.90:1",
+    "width": 66,
+    "height": 36,
+    "city": "Trivandrum (Thiruvanthapuram)",
+    "state": "Kerala"
+  },
+  {
+    "name": "PVR: Palazzo, The Nexus Vijaya Mall",
+    "ratio": "1.90:1",
+    "width": 70,
+    "height": 39,
+    "city": "Chennai",
+    "state": "Tamil Nadu"
+  },
+  {
+    "name": "INOX: LUXE Phoenix Market City, Velachery",
+    "ratio": "1.90:1",
+    "width": 63,
+    "height": 35,
+    "city": "Chennai",
+    "state": "Tamil Nadu"
+  },
+  {
+    "name": "Broadway Cinemas: Coimbatore",
+    "ratio": "1.90:1",
+    "width": 71,
+    "height": 37,
+    "city": "Coimbatore",
+    "state": "Tamil Nadu"
+  },
+  {
+    "name": "INOX: South City, Kolkata",
+    "ratio": "1.90:1",
+    "width": 50,
+    "height": 28,
+    "city": "Kolkata",
+    "state": "West Bengal"
+  },
+  {
+    "name": "AIPL Joy Street, Gurugram",
+    "ratio": "",
+    "width": "",
+    "height": "",
+    "city": "Gurugram",
+    "state": "Haryana"
+  },
+  {
+    "name": "PVR Pacific Mall, Jaipur",
+    "ratio": "",
+    "width": "",
+    "height": "",
+    "city": "Jaipur",
+    "state": "Rajasthan"
+  },
+  {
+    "name": "AMB Classic (VICTORY)",
+    "ratio": "",
+    "width": "",
+    "height": "",
+    "city": "Hyderabad",
+    "state": "Telangana"
+  }
+]
